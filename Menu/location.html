@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>Pizza Hut Mongolia – Сонголт</title>
+<meta name="claude:search" content="Mobile landing page for Pizza Hut Mongolia. The visitor picks between two large buttons, Delivery menu or Restaurant menu, and the matching PDF menu opens in a viewer with a back button at the top. Red and white.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--red:#e4002b;--dark:#7a0017;--bg:#fff7f2;--card:#fff;--ink:#222;--mut:#6b6b6b;--line:#f0dcd3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1212;--card:#271a1a;--ink:#f5eaea;--mut:#b9a5a5;--line:#3a2626}}
+:root[data-theme="dark"]{--bg:#1b1212;--card:#271a1a;--ink:#f5eaea;--mut:#b9a5a5;--line:#3a2626}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.view{display:none}.view.on{display:block}
+/* landing */
+.hero{background:linear-gradient(160deg,var(--red),var(--dark));color:#fff;padding:36px 22px 70px;text-align:center;border-radius:0 0 32px 32px}
+.logo{display:inline-block;background:#fff;color:var(--red);font-weight:900;font-size:22px;padding:8px 18px;border-radius:40px;letter-spacing:.5px}
+.hero h1{margin:22px 0 6px;font-size:26px}
+.hero p{margin:0;opacity:.9;font-size:15px}
+.choices{padding:0 18px;margin-top:-44px;display:grid;gap:16px}
+.choice{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:16px;background:var(--card);border:2px solid transparent;border-radius:22px;padding:22px 18px;box-shadow:0 8px 24px rgba(120,0,20,.15);transition:transform .15s,border-color .15s}
+.choice:active{transform:scale(.97);border-color:var(--red)}
+.choice:focus-visible{outline:3px solid var(--red)}
+.ico{flex:none;width:64px;height:64px;border-radius:18px;background:#ffe6e0;display:grid;place-items:center;font-size:34px}
+.choice b{display:block;font-size:19px}
+.choice span.s{display:block;color:var(--mut);font-size:13.5px;margin-top:3px}
+.arrow{margin-left:auto;color:var(--red);font-size:26px;font-weight:700}
+.foot{text-align:center;color:var(--mut);font-size:13px;padding:26px 18px}
+
+.ico{width:84px;height:84px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.ico img{width:100%;height:100%;object-fit:cover;display:block}
+
+#home{max-width:480px;margin:0 auto}
+</style>
+</head>
+<body>
+
+<section class="view on" id="home" aria-label="Эхлэл">
+  <div class="hero">
+    <div class="logo">Pizza Hut</div>
+    <h1>Тавтай морил!</h1>
+    <p>Хүргэлтийн байршлаа сонгоно уу</p>
+  </div>
+  <div class="choices">
+    <a class="choice" id="go-express2" href="Express2.pdf" target="_blank" rel="noopener">
+      <div class="ico">📍</div>
+      <div><b>УИД Шангри-Ла, Номин 32</b><span class="s">Хүргэлтийн меню</span></div>
+      <div class="arrow">›</div>
+    </a>
+    <a class="choice" id="go-express1" href="Express1.pdf" target="_blank" rel="noopener">
+      <div class="ico">📍</div>
+      <div><b>Налайх, Товчоо 22</b><span class="s">Хүргэлтийн меню</span></div>
+      <div class="arrow">›</div>
+    </a>
+  </div>
+</section>
+
+
+</body>
+</html>
